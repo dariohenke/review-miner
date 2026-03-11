@@ -1,0 +1,66 @@
+{
+  "last_updated": "2026-03-11",
+  "note": "Dados oficiais das lojas. Atualize manualmente ao rodar novo scraping.",
+  "apps": {
+    "Ring": {
+      "google_play": {
+        "official_rating": 4.8,
+        "official_total_reviews": 492000,
+        "url": "https://play.google.com/store/apps/details?id=com.ringapp"
+      },
+      "apple_store": {
+        "official_rating": 4.7,
+        "official_total_reviews": 1400000,
+        "url": "https://apps.apple.com/app/ring/id926940297"
+      }
+    },
+    "Arlo": {
+      "google_play": {
+        "official_rating": 3.9,
+        "official_total_reviews": 181000,
+        "url": "https://play.google.com/store/apps/details?id=com.arlo.app"
+      },
+      "apple_store": {
+        "official_rating": 4.0,
+        "official_total_reviews": 295000,
+        "url": "https://apps.apple.com/app/arlo/id1135183590"
+      }
+    },
+    "SimpliSafe": {
+      "google_play": {
+        "official_rating": 2.1,
+        "official_total_reviews": 32200,
+        "url": "https://play.google.com/store/apps/details?id=com.simplisafe.mobile"
+      },
+      "apple_store": {
+        "official_rating": 4.8,
+        "official_total_reviews": 323000,
+        "url": "https://apps.apple.com/app/simplisafe/id1010055094"
+      }
+    },
+    "ADT": {
+      "google_play": {
+        "official_rating": 3.6,
+        "official_total_reviews": 856,
+        "url": "https://play.google.com/store/apps/details?id=com.adt.adtcontrolalarm"
+      },
+      "apple_store": {
+        "official_rating": 4.8,
+        "official_total_reviews": 494000,
+        "url": "https://apps.apple.com/app/adt/id391703966"
+      }
+    },
+    "Abode": {
+      "google_play": {
+        "official_rating": 4.3,
+        "official_total_reviews": 1680,
+        "url": "https://play.google.com/store/apps/details?id=com.abode.abode"
+      },
+      "apple_store": {
+        "official_rating": 4.2,
+        "official_total_reviews": 4500,
+        "url": "https://apps.apple.com/app/abode/id1079955120"
+      }
+    }
+  }
+}

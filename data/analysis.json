@@ -1,427 +1,422 @@
 {
   "metadata": {
-    "total_reviews": 400,
+    "total_reviews": 500,
     "apps_analyzed": 5,
     "date_range": {
-      "start": "2025-09-11 00:00:00",
+      "start": "2024-04-22 00:00:00",
       "end": "2026-03-10 00:00:00"
     },
-    "analyzed_at": "2026-03-10T22:51:33.487947"
+    "analyzed_at": "2026-03-11T12:27:06.319893"
   },
   "app_metrics": {
     "ADT": {
-      "total_reviews": 80,
-      "avg_rating": 3.12,
+      "total_reviews": 100,
+      "avg_rating": 1.98,
       "rating_distribution": {
-        "1": 19,
-        "2": 8,
-        "3": 15,
-        "4": 20,
-        "5": 18
+        "1": 56,
+        "2": 20,
+        "3": 6,
+        "4": 6,
+        "5": 12
       },
       "sentiment": {
-        "positive": 48,
-        "neutral": 17,
-        "negative": 15
+        "positive": 27,
+        "neutral": 43,
+        "negative": 30
       },
-      "sentiment_score_avg": 0.125,
+      "sentiment_score_avg": -0.009,
       "top_keywords": [
         [
           "app",
-          15.349
+          20.222
         ],
         [
-          "works",
-          8.708
+          "adt",
+          8.082
         ],
         [
           "camera",
-          8.024
+          6.328
         ],
         [
-          "security",
-          7.973
+          "service",
+          6.297
         ],
         [
-          "quality",
-          7.905
+          "home",
+          5.598
         ],
         [
-          "camera quality",
-          6.381
+          "time",
+          5.466
         ],
         [
-          "average",
-          5.962
+          "cameras",
+          5.231
         ],
         [
-          "support",
-          5.953
+          "just",
+          5.192
         ],
         [
-          "issues",
-          5.851
+          "good",
+          4.965
         ],
         [
-          "crashes",
-          5.801
+          "work",
+          4.837
         ],
         [
-          "reliable",
-          5.784
+          "phone",
+          4.735
         ],
         [
-          "great",
-          5.732
+          "horrible",
+          4.724
         ],
         [
-          "interface",
-          5.091
+          "able",
+          4.708
         ],
         [
-          "app works",
-          4.889
+          "help",
+          4.467
         ],
         [
-          "issues camera",
-          4.781
+          "way",
+          4.009
         ]
       ],
       "stores": {
-        "apple_store": 43,
-        "google_play": 37
+        "google_play": 100
       }
     },
     "Abode": {
-      "total_reviews": 80,
-      "avg_rating": 3.28,
+      "total_reviews": 100,
+      "avg_rating": 1.91,
       "rating_distribution": {
-        "1": 19,
-        "2": 6,
-        "3": 14,
-        "4": 16,
-        "5": 25
+        "1": 60,
+        "2": 19,
+        "3": 2,
+        "4": 8,
+        "5": 11
       },
       "sentiment": {
-        "positive": 47,
-        "neutral": 21,
-        "negative": 12
+        "positive": 39,
+        "neutral": 31,
+        "negative": 30
+      },
+      "sentiment_score_avg": 0.039,
+      "top_keywords": [
+        [
+          "app",
+          21.395
+        ],
+        [
+          "abode",
+          8.309
+        ],
+        [
+          "work",
+          8.033
+        ],
+        [
+          "works",
+          7.381
+        ],
+        [
+          "won",
+          6.241
+        ],
+        [
+          "does",
+          5.87
+        ],
+        [
+          "home",
+          5.776
+        ],
+        [
+          "support",
+          5.488
+        ],
+        [
+          "great",
+          5.361
+        ],
+        [
+          "security",
+          5.318
+        ],
+        [
+          "crashes",
+          5.145
+        ],
+        [
+          "times",
+          5.087
+        ],
+        [
+          "alarm",
+          5.042
+        ],
+        [
+          "open",
+          4.78
+        ],
+        [
+          "device",
+          4.779
+        ]
+      ],
+      "stores": {
+        "google_play": 100
+      }
+    },
+    "Arlo": {
+      "total_reviews": 100,
+      "avg_rating": 2.62,
+      "rating_distribution": {
+        "1": 44,
+        "2": 12,
+        "3": 10,
+        "4": 6,
+        "5": 28
+      },
+      "sentiment": {
+        "positive": 40,
+        "neutral": 44,
+        "negative": 16
+      },
+      "sentiment_score_avg": 0.137,
+      "top_keywords": [
+        [
+          "app",
+          16.236
+        ],
+        [
+          "cameras",
+          9.079
+        ],
+        [
+          "arlo",
+          8.128
+        ],
+        [
+          "great",
+          7.258
+        ],
+        [
+          "camera",
+          6.079
+        ],
+        [
+          "use",
+          5.538
+        ],
+        [
+          "easy",
+          5.495
+        ],
+        [
+          "update",
+          5.172
+        ],
+        [
+          "working",
+          4.89
+        ],
+        [
+          "motion",
+          4.85
+        ],
+        [
+          "subscription",
+          4.488
+        ],
+        [
+          "best",
+          4.144
+        ],
+        [
+          "notifications",
+          3.783
+        ],
+        [
+          "don",
+          3.754
+        ],
+        [
+          "recordings",
+          3.655
+        ]
+      ],
+      "stores": {
+        "google_play": 100
+      }
+    },
+    "Ring": {
+      "total_reviews": 100,
+      "avg_rating": 2.76,
+      "rating_distribution": {
+        "1": 41,
+        "2": 14,
+        "3": 4,
+        "4": 10,
+        "5": 31
+      },
+      "sentiment": {
+        "positive": 52,
+        "neutral": 29,
+        "negative": 19
       },
       "sentiment_score_avg": 0.191,
       "top_keywords": [
         [
-          "app",
-          16.926
+          "ring",
+          11.786
         ],
         [
-          "works",
-          10.935
+          "good",
+          8.273
         ],
-        [
-          "security",
-          7.842
-        ],
-        [
-          "camera",
-          7.672
-        ],
-        [
-          "crashes",
-          7.25
-        ],
-        [
-          "app works",
-          6.817
-        ],
-        [
-          "quality",
-          6.805
-        ],
-        [
-          "reliable",
-          6.6
-        ],
-        [
-          "time",
-          6.527
-        ],
-        [
-          "interface",
-          6.238
-        ],
-        [
-          "great",
-          5.952
-        ],
-        [
-          "best",
-          5.82
-        ],
-        [
-          "app crashes",
-          5.534
-        ],
-        [
-          "camera quality",
-          5.042
-        ],
-        [
-          "easy",
-          5.03
-        ]
-      ],
-      "stores": {
-        "google_play": 44,
-        "apple_store": 36
-      }
-    },
-    "Arlo": {
-      "total_reviews": 80,
-      "avg_rating": 3.65,
-      "rating_distribution": {
-        "1": 9,
-        "2": 6,
-        "3": 19,
-        "4": 16,
-        "5": 30
-      },
-      "sentiment": {
-        "positive": 57,
-        "neutral": 15,
-        "negative": 8
-      },
-      "sentiment_score_avg": 0.324,
-      "top_keywords": [
         [
           "app",
-          17.303
-        ],
-        [
-          "works",
-          11.478
-        ],
-        [
-          "security",
-          10.063
-        ],
-        [
-          "camera",
-          9.203
-        ],
-        [
-          "great",
-          8.209
-        ],
-        [
-          "app works",
-          7.887
-        ],
-        [
-          "easy",
-          7.458
-        ],
-        [
-          "best",
-          7.397
-        ],
-        [
-          "time",
-          7.369
-        ],
-        [
-          "interface",
-          7.245
-        ],
-        [
-          "home",
-          6.331
-        ],
-        [
-          "home security",
-          6.331
+          7.077
         ],
         [
           "love",
-          6.131
+          6.204
         ],
         [
-          "use",
-          5.981
-        ],
-        [
-          "recommend",
-          5.815
-        ]
-      ],
-      "stores": {
-        "google_play": 42,
-        "apple_store": 38
-      }
-    },
-    "Ring": {
-      "total_reviews": 80,
-      "avg_rating": 3.46,
-      "rating_distribution": {
-        "1": 11,
-        "2": 9,
-        "3": 19,
-        "4": 14,
-        "5": 27
-      },
-      "sentiment": {
-        "positive": 50,
-        "neutral": 14,
-        "negative": 16
-      },
-      "sentiment_score_avg": 0.146,
-      "top_keywords": [
-        [
-          "app",
-          20.141
-        ],
-        [
-          "works",
-          10.782
-        ],
-        [
-          "camera",
-          9.405
-        ],
-        [
-          "quality",
-          8.903
+          "time",
+          5.314
         ],
         [
           "great",
-          8.02
+          5.28
         ],
         [
-          "security",
-          7.265
+          "cameras",
+          5.235
         ],
         [
-          "camera quality",
-          7.174
-        ],
-        [
-          "average",
-          6.36
-        ],
-        [
-          "issues",
-          6.097
-        ],
-        [
-          "app works",
-          5.743
-        ],
-        [
-          "interface",
-          5.344
+          "doorbell",
+          4.772
         ],
         [
           "easy",
-          5.265
+          4.763
         ],
         [
-          "annoying",
-          4.979
+          "notifications",
+          4.532
         ],
         [
-          "alerts",
-          4.957
+          "like",
+          4.124
         ],
         [
-          "way",
-          4.83
+          "phone",
+          4.118
+        ],
+        [
+          "service",
+          4.075
+        ],
+        [
+          "keeps",
+          4.056
+        ],
+        [
+          "door",
+          4.016
         ]
       ],
       "stores": {
-        "apple_store": 41,
-        "google_play": 39
+        "google_play": 100
       }
     },
     "SimpliSafe": {
-      "total_reviews": 80,
-      "avg_rating": 3.91,
+      "total_reviews": 100,
+      "avg_rating": 4.13,
       "rating_distribution": {
-        "1": 5,
-        "2": 7,
-        "3": 13,
-        "4": 20,
-        "5": 35
+        "1": 12,
+        "2": 6,
+        "3": 6,
+        "4": 9,
+        "5": 67
       },
       "sentiment": {
-        "positive": 56,
-        "neutral": 17,
-        "negative": 7
+        "positive": 72,
+        "neutral": 18,
+        "negative": 10
       },
-      "sentiment_score_avg": 0.322,
+      "sentiment_score_avg": 0.326,
       "top_keywords": [
         [
-          "app",
-          14.626
-        ],
-        [
-          "works",
-          10.858
-        ],
-        [
-          "security",
-          9.686
-        ],
-        [
-          "camera",
-          9.254
-        ],
-        [
-          "crashes",
-          9.088
-        ],
-        [
-          "best",
-          7.444
-        ],
-        [
-          "app works",
-          7.257
+          "easy",
+          11.066
         ],
         [
           "great",
-          6.853
+          10.081
         ],
         [
-          "quality",
-          6.579
+          "app",
+          8.584
         ],
         [
-          "interface",
-          6.503
-        ],
-        [
-          "security app",
-          6.332
+          "simplisafe",
+          7.206
         ],
         [
           "love",
-          6.212
+          7.053
         ],
         [
-          "time",
-          6.078
+          "good",
+          6.832
         ],
         [
-          "camera quality",
-          5.699
+          "use",
+          6.227
         ],
         [
-          "highly",
-          5.522
+          "cameras",
+          6.116
+        ],
+        [
+          "security",
+          5.837
+        ],
+        [
+          "home",
+          5.626
+        ],
+        [
+          "service",
+          5.47
+        ],
+        [
+          "set",
+          4.827
+        ],
+        [
+          "reliable",
+          4.799
+        ],
+        [
+          "works",
+          4.734
+        ],
+        [
+          "ve",
+          4.541
         ]
       ],
       "stores": {
-        "apple_store": 40,
-        "google_play": 40
+        "google_play": 100
       }
     }
   },
@@ -429,386 +424,368 @@
     {
       "topic_id": 1,
       "keywords": [
+        "ring",
+        "best",
+        "set",
+        "easy",
         "great",
-        "app",
-        "responsive",
-        "security",
-        "vision",
-        "night",
-        "excellent",
-        "installation"
+        "love",
+        "used",
+        "happy"
       ],
-      "label": "Tópico 1: great, app, responsive"
+      "label": "Tópico 1: ring, best, set"
     },
     {
       "topic_id": 2,
       "keywords": [
-        "time",
-        "straightforward",
-        "flawlessly",
-        "real",
-        "alerts",
-        "product",
-        "setup",
-        "excellent"
+        "app",
+        "motion",
+        "just",
+        "home",
+        "camera",
+        "update",
+        "quality",
+        "bad"
       ],
-      "label": "Tópico 2: time, straightforward, flawlessly"
+      "label": "Tópico 2: app, motion, just"
     },
     {
       "topic_id": 3,
       "keywords": [
-        "detection",
-        "motion",
-        "stars",
-        "notifications",
-        "instantly",
-        "arrive",
-        "accurate",
-        "fast"
+        "great",
+        "easy",
+        "use",
+        "works",
+        "cameras",
+        "app",
+        "open",
+        "far"
       ],
-      "label": "Tópico 3: detection, motion, stars"
+      "label": "Tópico 3: great, easy, use"
     },
     {
       "topic_id": 4,
       "keywords": [
-        "support",
-        "better",
-        "camera",
-        "quality",
-        "improved",
-        "notification",
-        "options",
-        "settings"
+        "good",
+        "love",
+        "user",
+        "friendly",
+        "excellent",
+        "app",
+        "phone",
+        "old"
       ],
-      "label": "Tópico 4: support, better, camera"
+      "label": "Tópico 4: good, love, user"
     },
     {
       "topic_id": 5,
       "keywords": [
-        "works",
-        "perfectly",
-        "security",
-        "set",
-        "daily",
         "app",
-        "use",
-        "easy"
+        "notifications",
+        "terrible",
+        "crashes",
+        "nice",
+        "reliable",
+        "ok",
+        "keeps"
       ],
-      "label": "Tópico 5: works, perfectly, security"
+      "label": "Tópico 5: app, notifications, terrible"
     }
   ],
   "temporal_trends": {
     "ADT": [
       {
-        "month": "2025-09",
-        "avg_rating": 2.6363636363636362,
-        "avg_sentiment": 0.07772727272727273,
-        "count": 11
-      },
-      {
-        "month": "2025-10",
-        "avg_rating": 3.727272727272727,
-        "avg_sentiment": 0.17163636363636364,
-        "count": 11
-      },
-      {
-        "month": "2025-11",
-        "avg_rating": 3.3,
-        "avg_sentiment": 0.19949999999999998,
-        "count": 10
-      },
-      {
         "month": "2025-12",
-        "avg_rating": 3.0,
-        "avg_sentiment": 0.09913333333333334,
-        "count": 15
+        "avg_rating": 1.8181818181818181,
+        "avg_sentiment": -0.047727272727272736,
+        "count": 11
       },
       {
         "month": "2026-01",
-        "avg_rating": 3.235294117647059,
-        "avg_sentiment": 0.26188235294117646,
-        "count": 17
+        "avg_rating": 1.7857142857142858,
+        "avg_sentiment": -0.02342857142857143,
+        "count": 42
       },
       {
         "month": "2026-02",
-        "avg_rating": 2.8,
-        "avg_sentiment": -0.05073333333333333,
-        "count": 15
+        "avg_rating": 2.0277777777777777,
+        "avg_sentiment": 0.014138888888888892,
+        "count": 36
       },
       {
         "month": "2026-03",
-        "avg_rating": 5.0,
-        "avg_sentiment": 0.1,
-        "count": 1
+        "avg_rating": 2.727272727272727,
+        "avg_sentiment": 0.00918181818181818,
+        "count": 11
       }
     ],
     "Abode": [
       {
+        "month": "2024-04",
+        "avg_rating": 1.0,
+        "avg_sentiment": -0.6,
+        "count": 1
+      },
+      {
+        "month": "2024-05",
+        "avg_rating": 2.5,
+        "avg_sentiment": 0.0735,
+        "count": 6
+      },
+      {
+        "month": "2024-06",
+        "avg_rating": 1.0,
+        "avg_sentiment": 0.0,
+        "count": 1
+      },
+      {
+        "month": "2024-07",
+        "avg_rating": 2.0,
+        "avg_sentiment": 0.0685,
+        "count": 6
+      },
+      {
+        "month": "2024-08",
+        "avg_rating": 1.6666666666666667,
+        "avg_sentiment": 0.14866666666666667,
+        "count": 6
+      },
+      {
+        "month": "2024-09",
+        "avg_rating": 2.1666666666666665,
+        "avg_sentiment": 0.22216666666666665,
+        "count": 6
+      },
+      {
+        "month": "2024-10",
+        "avg_rating": 1.25,
+        "avg_sentiment": 0.07375000000000001,
+        "count": 4
+      },
+      {
+        "month": "2024-11",
+        "avg_rating": 2.0,
+        "avg_sentiment": 0.2135,
+        "count": 4
+      },
+      {
+        "month": "2024-12",
+        "avg_rating": 1.8,
+        "avg_sentiment": 0.018799999999999994,
+        "count": 5
+      },
+      {
+        "month": "2025-01",
+        "avg_rating": 3.5,
+        "avg_sentiment": -0.05625000000000001,
+        "count": 4
+      },
+      {
+        "month": "2025-02",
+        "avg_rating": 5.0,
+        "avg_sentiment": 0.55,
+        "count": 2
+      },
+      {
+        "month": "2025-03",
+        "avg_rating": 2.0,
+        "avg_sentiment": 0.12066666666666666,
+        "count": 3
+      },
+      {
+        "month": "2025-04",
+        "avg_rating": 1.1111111111111112,
+        "avg_sentiment": -0.20299999999999999,
+        "count": 9
+      },
+      {
+        "month": "2025-05",
+        "avg_rating": 1.5,
+        "avg_sentiment": -0.16649999999999998,
+        "count": 2
+      },
+      {
+        "month": "2025-06",
+        "avg_rating": 2.3333333333333335,
+        "avg_sentiment": 0.325,
+        "count": 3
+      },
+      {
+        "month": "2025-07",
+        "avg_rating": 1.6666666666666667,
+        "avg_sentiment": -0.076,
+        "count": 3
+      },
+      {
+        "month": "2025-08",
+        "avg_rating": 2.6,
+        "avg_sentiment": 0.162,
+        "count": 5
+      },
+      {
         "month": "2025-09",
-        "avg_rating": 2.25,
-        "avg_sentiment": -0.12941666666666665,
-        "count": 12
+        "avg_rating": 1.2,
+        "avg_sentiment": -0.35119999999999996,
+        "count": 5
       },
       {
         "month": "2025-10",
-        "avg_rating": 3.2,
-        "avg_sentiment": 0.2946666666666667,
-        "count": 15
+        "avg_rating": 2.3333333333333335,
+        "avg_sentiment": -0.16533333333333333,
+        "count": 3
       },
       {
         "month": "2025-11",
-        "avg_rating": 4.153846153846154,
-        "avg_sentiment": 0.33592307692307694,
-        "count": 13
+        "avg_rating": 2.6,
+        "avg_sentiment": 0.30300000000000005,
+        "count": 5
       },
       {
         "month": "2025-12",
-        "avg_rating": 3.0,
-        "avg_sentiment": 0.127,
-        "count": 7
+        "avg_rating": 1.75,
+        "avg_sentiment": 0.14475,
+        "count": 4
       },
       {
         "month": "2026-01",
-        "avg_rating": 3.111111111111111,
-        "avg_sentiment": 0.12355555555555554,
-        "count": 18
+        "avg_rating": 1.3333333333333333,
+        "avg_sentiment": 0.05183333333333334,
+        "count": 6
       },
       {
         "month": "2026-02",
-        "avg_rating": 3.5833333333333335,
-        "avg_sentiment": 0.3080833333333333,
-        "count": 12
+        "avg_rating": 1.2,
+        "avg_sentiment": -0.15460000000000002,
+        "count": 5
       },
       {
         "month": "2026-03",
-        "avg_rating": 4.333333333333333,
-        "avg_sentiment": 0.41333333333333333,
-        "count": 3
+        "avg_rating": 1.0,
+        "avg_sentiment": 0.075,
+        "count": 2
       }
     ],
     "Arlo": [
       {
-        "month": "2025-09",
-        "avg_rating": 3.6666666666666665,
-        "avg_sentiment": 0.32516666666666666,
-        "count": 6
-      },
-      {
-        "month": "2025-10",
-        "avg_rating": 3.3333333333333335,
-        "avg_sentiment": 0.269,
-        "count": 12
-      },
-      {
-        "month": "2025-11",
-        "avg_rating": 3.588235294117647,
-        "avg_sentiment": 0.3161176470588235,
-        "count": 17
-      },
-      {
-        "month": "2025-12",
-        "avg_rating": 3.8125,
-        "avg_sentiment": 0.365,
-        "count": 16
-      },
-      {
-        "month": "2026-01",
-        "avg_rating": 4.071428571428571,
-        "avg_sentiment": 0.3549285714285714,
-        "count": 14
-      },
-      {
-        "month": "2026-02",
-        "avg_rating": 2.7777777777777777,
-        "avg_sentiment": 0.16244444444444445,
-        "count": 9
-      },
-      {
         "month": "2026-03",
-        "avg_rating": 4.333333333333333,
-        "avg_sentiment": 0.5116666666666666,
-        "count": 6
+        "avg_rating": 2.62,
+        "avg_sentiment": 0.13743,
+        "count": 100
       }
     ],
     "Ring": [
       {
-        "month": "2025-09",
-        "avg_rating": 3.142857142857143,
-        "avg_sentiment": 0.2374285714285714,
-        "count": 7
-      },
-      {
-        "month": "2025-10",
-        "avg_rating": 3.8,
-        "avg_sentiment": 0.23106666666666664,
-        "count": 15
-      },
-      {
-        "month": "2025-11",
-        "avg_rating": 3.2777777777777777,
-        "avg_sentiment": -0.026777777777777775,
-        "count": 18
-      },
-      {
-        "month": "2025-12",
-        "avg_rating": 2.642857142857143,
-        "avg_sentiment": -0.05378571428571429,
-        "count": 14
-      },
-      {
-        "month": "2026-01",
-        "avg_rating": 4.133333333333334,
-        "avg_sentiment": 0.37353333333333333,
-        "count": 15
-      },
-      {
-        "month": "2026-02",
-        "avg_rating": 3.875,
-        "avg_sentiment": 0.30762500000000004,
-        "count": 8
-      },
-      {
         "month": "2026-03",
-        "avg_rating": 3.0,
-        "avg_sentiment": -0.084,
-        "count": 3
+        "avg_rating": 2.76,
+        "avg_sentiment": 0.19069,
+        "count": 100
       }
     ],
     "SimpliSafe": [
       {
-        "month": "2025-09",
-        "avg_rating": 3.5,
-        "avg_sentiment": 0.179125,
-        "count": 8
-      },
-      {
-        "month": "2025-10",
-        "avg_rating": 3.8461538461538463,
-        "avg_sentiment": 0.33299999999999996,
-        "count": 13
-      },
-      {
-        "month": "2025-11",
-        "avg_rating": 3.625,
-        "avg_sentiment": 0.2925625,
-        "count": 16
-      },
-      {
-        "month": "2025-12",
-        "avg_rating": 4.3125,
-        "avg_sentiment": 0.3924375,
-        "count": 16
-      },
-      {
-        "month": "2026-01",
-        "avg_rating": 4.285714285714286,
-        "avg_sentiment": 0.4056428571428571,
-        "count": 14
-      },
-      {
         "month": "2026-02",
-        "avg_rating": 4.0,
-        "avg_sentiment": 0.32499999999999996,
-        "count": 8
+        "avg_rating": 3.984848484848485,
+        "avg_sentiment": 0.3371515151515152,
+        "count": 66
       },
       {
         "month": "2026-03",
-        "avg_rating": 3.2,
-        "avg_sentiment": 0.1568,
-        "count": 5
+        "avg_rating": 4.411764705882353,
+        "avg_sentiment": 0.30320588235294116,
+        "count": 34
       }
     ]
   },
   "top_helpful_reviews": [
     {
-      "app": "Abode",
+      "app": "Ring",
       "store": "google_play",
-      "rating": 1,
-      "sentiment_label": "neutral",
-      "full_text": "Video quality bad at night Daytime video is fine but night vision is very grainy and dark. Expected much better quality.",
-      "thumbs_up": 50,
-      "date": "2025-11-06 00:00:00"
-    },
-    {
-      "app": "Abode",
-      "store": "google_play",
-      "rating": 5,
+      "rating": 2,
       "sentiment_label": "positive",
-      "full_text": "Best security app Very user friendly. The interface is clean and intuitive. Works as advertised.",
-      "thumbs_up": 50,
-      "date": "2025-12-07 00:00:00"
+      "full_text": "Camera live view slow, it's taking 15-20 seconds on a fast fibre connection to view.Other times just won't live view just won't load. Also many adverts on the UI advertising ring products 🙄",
+      "thumbs_up": 29,
+      "date": "2026-03-08 00:00:00"
     },
     {
       "app": "Ring",
       "store": "google_play",
-      "rating": 3,
+      "rating": 1,
+      "sentiment_label": "neutral",
+      "full_text": "The first doorbell from Amazon was defective and the return process was a nightmare. The second doorbell works but it's hit and miss on what it detects and the notifications also hit and miss, can be extremely laggy when somebody rings the chime. Won't even pick up vehicles in my driveway well in view and 20 ft. from the camera. The app is marketing forward and requires a subscription if you want to record. Totally inconsistent and unreliable if you're looking for security.",
+      "thumbs_up": 23,
+      "date": "2026-03-10 00:00:00"
+    },
+    {
+      "app": "SimpliSafe",
+      "store": "google_play",
+      "rating": 1,
       "sentiment_label": "negative",
-      "full_text": "Motion detection issues Tons of false alerts for everything: wind, shadows, bugs. Very annoying and unreliable.",
-      "thumbs_up": 50,
-      "date": "2025-11-11 00:00:00"
+      "full_text": "Do not get simplisafe! the cameras are horrible for any price. connection problems, slow, poor quality, when you change settings they don't always save. your settings will reset or just flat out not be ignored. get a $500 system that gives you 8k quality. these cameras are 720i and grainy because of their poor connection. I have it up and down with my internet, amd these cameras can't handle 3' from the base and router. oh, you'll also get unwanted notifications.",
+      "thumbs_up": 23,
+      "date": "2026-03-08 00:00:00"
     },
     {
       "app": "ADT",
       "store": "google_play",
-      "rating": 5,
-      "sentiment_label": "positive",
-      "full_text": "Love this app! Works perfectly with my security system. Very easy to set up and use daily.",
-      "thumbs_up": 50,
-      "date": "2025-10-31 00:00:00"
-    },
-    {
-      "app": "Ring",
-      "store": "google_play",
-      "rating": 3,
-      "sentiment_label": "positive",
-      "full_text": "It's fine Does what it promises. Nothing special but no major issues either. Camera quality is average.",
-      "thumbs_up": 49,
-      "date": "2025-11-23 00:00:00"
-    },
-    {
-      "app": "Abode",
-      "store": "google_play",
-      "rating": 3,
-      "sentiment_label": "positive",
-      "full_text": "Average experience Camera quality is decent. App could be improved with better notification options and settings.",
-      "thumbs_up": 49,
-      "date": "2026-01-14 00:00:00"
-    },
-    {
-      "app": "Ring",
-      "store": "google_play",
-      "rating": 2,
-      "sentiment_label": "negative",
-      "full_text": "Motion detection issues Tons of false alerts for everything: wind, shadows, bugs. Very annoying and unreliable.",
-      "thumbs_up": 49,
-      "date": "2025-10-14 00:00:00"
-    },
-    {
-      "app": "Abode",
-      "store": "google_play",
-      "rating": 3,
-      "sentiment_label": "positive",
-      "full_text": "Subscription too expensive Great hardware but the monthly subscription cost is way too high for basic features.",
-      "thumbs_up": 49,
-      "date": "2026-02-27 00:00:00"
-    },
-    {
-      "app": "Arlo",
-      "store": "google_play",
-      "rating": 3,
+      "rating": 1,
       "sentiment_label": "neutral",
-      "full_text": "Mixed feelings Setup was easy but the app interface feels outdated. Works well enough for basic monitoring.",
-      "thumbs_up": 49,
-      "date": "2026-03-08 00:00:00"
+      "full_text": "the video camera's ability to detect and distinguish between a person, animal, or car is absolutely horrible and constantly being set off incorrectly. Spider webs are being detected as people. It's honestly unsafe because it has happened so much that I choose to ignore the notifications now, so if there ever was an actual intruder outside my house, I probabaly wouldn't even know. In addition, the app offers no option to delete clip all together.",
+      "thumbs_up": 21,
+      "date": "2026-01-10 00:00:00"
     },
     {
       "app": "Arlo",
       "store": "google_play",
       "rating": 1,
+      "sentiment_label": "neutral",
+      "full_text": "It would be nice to be able to record 4k while live streaming like before, now you can only do it if you lower your resolution which is absurd. I would like to see better video quality and longer recordings or a better option for 24hr recording than those expensive plans and solar panels, we miss a lot of video footage because of it and almost makes it worthless. I have 4K cameras recording in 2K, please explain..? There are a lot of better optiond out there like Eufy and cheaper at home depot.",
+      "thumbs_up": 19,
+      "date": "2026-03-10 00:00:00"
+    },
+    {
+      "app": "Abode",
+      "store": "google_play",
+      "rating": 1,
+      "sentiment_label": "positive",
+      "full_text": "STILL NOT FIXED IN 2025.... Guess they gave up. STILL NOT FIXED as of October 1rst. 2021 Geofence loses track of phone. Never knows if your home and away. Automations only work half the time. One day geofence triggers automtion next dsy it doesn't. Worked perfect in 2019 version 5 ruined a great system. Phone is constantly alerting me that adode location is working but it is NOT. Alarms every other day when it does recognze im home.",
+      "thumbs_up": 18,
+      "date": "2025-04-13 00:00:00"
+    },
+    {
+      "app": "Abode",
+      "store": "google_play",
+      "rating": 2,
+      "sentiment_label": "neutral",
+      "full_text": "I went from 5 stars down to 2. One of my bigger pet peeves is having a free feature be moved behind a pay wall, and that's just what Abode did. I've used this app and service for a few years now. I bought a whole new kit only to discover the app had updated to put rich notifications behind a \"An event has occurred in your abode system\" when a door opens or when my alarm goes off is NOT helpful. You got my money. Here's your review.",
+      "thumbs_up": 17,
+      "date": "2024-11-04 00:00:00"
+    },
+    {
+      "app": "Abode",
+      "store": "google_play",
+      "rating": 4,
       "sentiment_label": "negative",
-      "full_text": "Poor customer support Camera stopped working after firmware update. Support takes days to respond. Very disappointed.",
-      "thumbs_up": 49,
-      "date": "2025-11-17 00:00:00"
+      "full_text": "Widget has been unresponsive since December2024 android update. I've uninstalled/reinstalled the app (also cleared cache and storage) but the problem persists rendering the widget useless. I typically use this widget daily so this is extremely inconvenient.",
+      "thumbs_up": 16,
+      "date": "2025-01-08 00:00:00"
+    },
+    {
+      "app": "Arlo",
+      "store": "google_play",
+      "rating": 1,
+      "sentiment_label": "neutral",
+      "full_text": "The new app SUCKS! I FINALLY got it to where I can disarm using standby but even with a midnight-7am Arm Home, it goes off constantly. It doesn't follow it's schedule!! Schedules are confusing and App is anything but intuitive. Can't go back to old app. I'll be retiring my 5 cameras and won't do any business with ARLO going forward and WON'T buy a subscription. Their niche was 1 week, no sub. They are trying everything they can to force people into a subscription. What a pice of $hit app.",
+      "thumbs_up": 13,
+      "date": "2026-03-09 00:00:00"
+    },
+    {
+      "app": "Abode",
+      "store": "google_play",
+      "rating": 1,
+      "sentiment_label": "negative",
+      "full_text": "DON'T BUY ABODE! I've had it for years and have constant hardware issues such as: Failure to record when actual security events occur. Slow or no response time from the call center when the alarm is triggered. Most automations don't work at all. Third-Party devices such as cameras can be integrated into Abode system, but they are basically useless. Abode will not record streams from third-party cameras. You still have to use their proprietary hardware which is awful and rarely works correctly.",
+      "thumbs_up": 13,
+      "date": "2026-01-08 00:00:00"
     }
   ]
 }
